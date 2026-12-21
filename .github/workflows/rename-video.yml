@@ -1,0 +1,17 @@
+name: Rename video
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename video file
+        run: |
+          git mv people/f219183c1d67ee3e42d9a6b8ec381f85c7dbfecda62daaafcf9946a94c9dddda.mp4 people/time-together-with-pakistani-students.mp4
+          git rm .github/workflows/rename-video.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rename video to time-together-with-pakistani-students.mp4"
+          git push
