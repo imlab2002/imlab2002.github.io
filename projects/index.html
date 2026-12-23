@@ -6,12 +6,20 @@
 <title>Projects | Intelligent Media Lab</title>
 <style>
 body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #111; }
-header { max-width: 960px; margin: 0 auto; padding: 32px 20px; text-align: center; }
+header { position: sticky; top: 0; z-index: 1000; background: #fff; margin: 0 auto; padding: 32px 20px; text-align: center; box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08); }
+[id] { scroll-margin-top: 240px; }
 nav a { margin: 0 12px; color: #0969da; text-decoration: none; }
 .affiliation { color: #666; }
 main { width: 100%; text-align: center; }
 main img { display: block; width: 100%; height: auto; margin-top: 12px; }
 .caption { max-width: 960px; margin: 12px auto; padding: 0 20px; font-size: 17px; line-height: 1.6; color: #333; }
+.project-list { max-width: 880px; margin: 0 auto; padding: 8px 24px 32px; text-align: left; }
+.project-list h2 { margin: 0 0 16px; text-align: center; }
+.project-list ul { margin: 0; padding-left: 24px; font-size: 1.05rem; line-height: 1.7; }
+.project-list li { margin-bottom: 8px; }
+.project-list a { color: #0969da; text-decoration: none; }
+.project-list a:hover { text-decoration: underline; }
+.project-list span { color: #666; }
 </style>
 </head>
 <body>
@@ -22,15 +30,24 @@ main img { display: block; width: 100%; height: auto; margin-top: 12px; }
 </header>
 <main>
 <h1>Projects</h1>
+<section class="project-list" aria-label="Research projects">
+<h2>Research Projects</h2>
+<ul>
+<li><a href="#cross-view-adaptive-representation-learning">Cross-View Adaptive Representation Learning</a> <span>(NRF, 2026-2029)</span></li>
+<li><a href="#data-hub-solid-electrolyte-materials">Data HUB for Solid Electrolyte Materials</a> <span>(NRF, 2024-2028)</span></li>
+<li><a href="#research-capacity-enhancement-project">Research Capacity Enhancement Project</a> <span>(Sejong University, 2025-2028)</span></li>
+<li><a href="#xops-ai-policy-simulation-platform">XOps AI Policy Simulation Platform</a> <span>(IITP/MSIT, 2024-2027)</span></li>
+</ul>
+</section>
 <section>
 <h2>Current Projects</h2>
-<img src="../cross-view-nrf-2026-2029.png" alt="Cross-view infographic">
+<img id="cross-view-adaptive-representation-learning" src="../cross-view-nrf-2026-2029.png" alt="Cross-view infographic">
 <p class="caption">Cross-View Adaptive Representation Learning (NRF, 2026-2029): learning representations that go beyond multi-view matching by modeling cross-view relationships.</p>
-<img src="data-hub-solid-electrolyte.png" alt="Data hub solid electrolyte">
+<img id="data-hub-solid-electrolyte-materials" src="data-hub-solid-electrolyte.png" alt="Data hub solid electrolyte">
 <p class="caption">Data HUB for Solid Electrolyte Materials (NRF, 2024-2028): a materials data hub built on the SyncroLab Data Cloud.</p>
-<img src="research-capacity-enhancement.png" alt="Research capacity enhancement infographic">
+<img id="research-capacity-enhancement-project" src="research-capacity-enhancement.png" alt="Research capacity enhancement infographic">
 <p class="caption">Research Capacity Enhancement Project (Sejong University, 2025-2028): building data from all fields, together with synthetic data and analysis models.</p>
-<img src="media-generation-edit-original-only-in-platform-0-e904e46a-662e-4b51-8565-9869a2b90979.webp" alt="XOps policy simulation infographic">
+<img id="xops-ai-policy-simulation-platform" src="media-generation-edit-original-only-in-platform-0-e904e46a-662e-4b51-8565-9869a2b90979.webp" alt="XOps policy simulation infographic">
 <p class="caption">XOps AI Policy Simulation Platform (IITP/MSIT, 2024-2027): simulating policies for depopulated areas with Sejong University Explainable AI research.</p>
 </section>
 <section>
