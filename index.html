@@ -6,13 +6,17 @@
 <title>Intelligent Media Lab</title>
 <style>
 body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; }
-header { text-align: center; padding: 48px 20px 32px; }
+header { position: sticky; top: 0; z-index: 1000; background: #fff; text-align: center; padding: 48px 20px 32px; box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08); } [id] { scroll-margin-top: 300px; }
 h1 { margin: 0 0 12px; font-size: 2.6rem; }
 .subtitle { margin: 0 0 8px; font-size: 1.4rem; color: #444; }
 .affiliation { margin: 0 0 24px; font-size: 1.1rem; color: #666; }
 nav a { margin: 0 14px; font-size: 1.1rem; color: #0969da; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 main { width: 100%; }
+.intro { max-width: 880px; margin: 0 auto; padding: 8px 24px 48px; }
+.intro h2 { margin: 0 0 24px; font-size: 2rem; text-align: center; }
+.intro p { margin: 0 0 20px; font-size: 1.1rem; line-height: 1.75; }
+.intro p:last-child { margin-bottom: 0; }
 main img { display: block; width: 100%; height: auto; }
 main img + img { margin-top: 12px; }
 </style>
@@ -28,13 +32,22 @@ main img + img { margin-top: 12px; }
 <a href="resources/">Resources</a>
 <a href="network/">Network</a>
 <a href="publication/">Publication</a>
-<a href="news/">News</a>      <a href="lecture/">Lecture</a><a href="membership/">Membership</a><a href="contact/">Contact</a>
+<a href="news/">News</a> <a href="lecture/">Lecture</a><a href="membership/">Membership</a><a href="contact/">Contact</a>
 </nav>
 </header>
 <main>
+<section class="intro" aria-labelledby="what-is-intelligent-media">
+<h2 id="what-is-intelligent-media">What Is Intelligent Media?</h2>
+<p>In the past, media served as a means of recording, storing, and delivering information. Newspapers, broadcasts, photographs, and videos were limited to showing people content created by others.</p>
+<p>With the advancement of artificial intelligence, however, the role of media is fundamentally changing. Media no longer simply displays information; it can recognize and understand people, objects, actions, and situations in video, and interpret their meaning.</p>
+<p>Twenty-five years ago, IMLab anticipated this transformation and introduced the concept of Intelligent Media. It means that through artificial intelligence, media gains intelligence, assists human vision and judgment, and further evolves to predict future risks and changes.</p>
+<p>IMLab’s research began with recognizing a single image, and has progressed to recognizing and processing sequences of images, processing and understanding video, understanding multiple videos together, and understanding cross-view video by connecting cameras across different spaces.</p>
+<p>It now extends to multimodal artificial intelligence, integrating sound, speech, text, and visual information for comprehensive situation awareness, to study Intelligent Media that understands video, sound, and language together.</p>
+</section>
 <img src="lab-profile.png" alt="Intelligent Media Lab profile">
 <img src="group-photo-1.jpg" alt="Intelligent Media Lab group photo 1">
 <img src="group-photo-2.jpg" alt="Intelligent Media Lab group photo 2">
+<img src="group-photo-3.jpg" alt="Intelligent Media Lab group photo 3">
 </main>
 </body>
 </html>
